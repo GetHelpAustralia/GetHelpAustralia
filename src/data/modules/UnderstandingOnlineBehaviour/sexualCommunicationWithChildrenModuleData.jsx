@@ -375,10 +375,13 @@ const SexualCommunicationWithChildrenModuleData = [
               <Link to="/justifications"> justifications module </Link>, take
               some time to complete this now before moving on so that you can
               recognise your justifications at the time you were engaging in
-              harmful behaviour and how you can challenge them.  If you have
-              sexually communicated with children, consider if the examples
-              below are relevant for you, as well as any others that you have
-              identified, and add these to your justification table.
+              harmful behaviour and how you can challenge them. Sexually 
+              communicating with children is illegal. If you have sexually 
+              communicated with children, consider if the examples below are 
+              relevant for you, as well as any others that you have identified.  
+              Add these to your justification table and identify ways to 
+              challenge each one. Recognising and challenging these justifications 
+              can help you make safer choices and prevent illegal behaviours.
             </p>
             <p>&nbsp;</p>
             <table className="table table-bordered">
