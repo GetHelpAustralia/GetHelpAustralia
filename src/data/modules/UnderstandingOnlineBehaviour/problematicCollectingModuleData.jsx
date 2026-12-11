@@ -123,8 +123,9 @@ const ProblematicCollectingModuleData = [
             &nbsp; Collecting these images is illegal.
           </p>
           <p>
-            Collecting can also become a problem when it starts to negatively
-            impact on the other things in your life, such as:
+            Collecting  legal content, such as adult pornography, can also 
+            become a problem when it starts to negatively impact on the 
+            other things in your life, such as:
           </p>
           <ul className="content-list">
             <li>
