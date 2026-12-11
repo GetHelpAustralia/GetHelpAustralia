@@ -150,13 +150,12 @@ const GuiltAndShameModuleData = [
             you think you are experiencing – guilt or shame?
           </p>
           <p>
-            We strongly encourage the people we work with to try to move away
-            from shame. Sometimes people are reluctant to do this, believing
-            that they should feel bad because of what they have done. We are not
-            excusing offending or suggesting people should not feel regret or
-            guilt. But shame is not helpful. It makes it more difficult for you
-            to move forwards – away from the offending behaviour – and towards
-            making a valuable contribution to your family, friends and society.
+            We encourage the people we work with to try to move away from shame, 
+            as shame can be a barrier to positive change. Sometimes people are 
+            reluctant to do this, as they recognise the harm of their behaviour. 
+            Moving from shame to guilt is not excusing offending or suggesting
+            people should not feel regret or guilt. But shame can stop people 
+            from being able to make positive changes to prevent harm. .
           </p>
           <br />
         </>
@@ -192,8 +191,7 @@ const GuiltAndShameModuleData = [
             accountability and making positive changes. Don't make excuses or try to justify your actions.
           </p>
           <p>
-            See this as an opportunity to learn and grow as a person. Identify
-            where you could have done better and make a plan for how to handle
+            Identify where you could have done better and make a plan for how to handle
             similar situations in the future. This can help give you the
             confidence that you won't repeat your mistakes.
           </p>
@@ -243,8 +241,7 @@ const GuiltAndShameModuleData = [
           <p>
             When we feel shame, it can be difficult to see the good things about
             ourselves and our lives. The shame spiral can make us only focus on
-            the negatives. We might, for example, expect others to only think
-            badly about us. It is important to get yourself out of the spiral.
+            the negatives. It is important to get yourself out of the spiral.
           </p>
           <p>
             One way of doing this is to recognise your unhelpful or negative
@@ -252,9 +249,10 @@ const GuiltAndShameModuleData = [
             remind yourself of the good things about yourself and your life.
             Make a list of things you like about yourself, things you are good
             at, things you have achieved, and things other people like about
-            you. It can be useful to carry the list around with you and look at
-            it when you feel shame. Keep adding to the list and keep reminding
-            yourself of the positives.
+            you. It can be useful to carry the list around with you and look 
+            at it when you feel shame. Keep adding to the list and keep 
+            reminding yourself of the positives, and you are able to make 
+            changes and build a positive life, free from harm.
           </p>
           <p>
             If you are unsure of positive and negative thinking (otherwise known
