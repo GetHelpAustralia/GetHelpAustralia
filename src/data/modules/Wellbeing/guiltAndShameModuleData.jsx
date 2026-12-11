@@ -241,7 +241,7 @@ const GuiltAndShameModuleData = [
           <p>
             When we feel shame, it can be difficult to see the good things about
             ourselves and our lives. The shame spiral can make us only focus on
-            the negatives.
+            the negatives. It is important to get yourself out of the spiral.
           </p>
           <p>
             One way of doing this is to recognise your unhelpful or negative
