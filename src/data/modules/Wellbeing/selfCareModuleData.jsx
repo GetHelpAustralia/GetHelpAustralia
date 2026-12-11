@@ -39,8 +39,8 @@ const SelfCareModuleData = [
             someone to discuss the information with.
           </p>
           <p>
-            Regularly using strategies like breathing techniques, grounding,
-            mindfulness, and self-compassion can help us to cope with difficult
+            Regularly using strategies like breathing techniques, grounding and
+            mindfulness can help us to cope with difficult
             emotions, thoughts, and situations.
           </p>
           <p>
