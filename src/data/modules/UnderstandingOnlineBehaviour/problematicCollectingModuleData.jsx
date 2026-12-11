@@ -119,7 +119,7 @@ const ProblematicCollectingModuleData = [
             If you are collecting images of child sexual abuse, then this is
             always a problem because it is&nbsp;<strong>harmful</strong>&nbsp;to
             both&nbsp;
-            <strong>the children</strong>&nbsp;and &nbsp;<strong>you</strong>
+            <strong>the children</strong>&nbsp;and&nbsp;<strong>you</strong>
             &nbsp; Collecting these images is illegal.
           </p>
           <p>
