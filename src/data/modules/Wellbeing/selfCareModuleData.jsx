@@ -39,8 +39,8 @@ const SelfCareModuleData = [
             someone to discuss the information with.
           </p>
           <p>
-            Regularly using strategies like breathing techniques, grounding,
-            mindfulness, and self-compassion can help us to cope with difficult
+            Regularly using strategies like breathing techniques, grounding and
+            mindfulness can help us to cope with difficult
             emotions, thoughts, and situations.
           </p>
           <p>
@@ -394,9 +394,9 @@ const SelfCareModuleData = [
                   hand and work up the arm. Move to your chest, scanning upwards
                   to your neck, face, jaw, and throat. Pay attention to any
                   sensations in your head, ears, and the back of your neck.
-                  Finally, think of your body as a whole, noticing how they all
-                  connect. Stay alert to any sensations that you experience and
-                  notice them without judgement.
+                  Finally, bring your attention to your body as a whole, noticing 
+                  how each part connects. Notice any feelings in your body as they 
+                  arise, without judging or trying to change them.
                 </p>
                 <p>
                   It is likely that your mind will wander during this exercise.
