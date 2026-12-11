@@ -503,8 +503,8 @@ const SexualCommunicationWithChildrenModuleData = [
               think about the dynamics of your interaction or relationship with
               the children concerned. This can be really hard to do, as
               sometimes people feel ashamed of their behaviour when they look at
-              it from the child’s point of view. But, remember that this is a
-              positive process, and considering the child’s point of view may
+              it from the child’s point of view. But, remember that this is an
+              important process, and considering the child’s point of view may
               help you prevent inappropriate online behaviour going forward.{" "}
             </p>
             <p>
