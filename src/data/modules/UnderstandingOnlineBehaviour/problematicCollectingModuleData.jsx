@@ -119,12 +119,13 @@ const ProblematicCollectingModuleData = [
             If you are collecting images of child sexual abuse, then this is
             always a problem because it is&nbsp;<strong>harmful</strong>&nbsp;to
             both&nbsp;
-            <strong>the children</strong>&nbsp;and &nbsp;<strong>you</strong>
+            <strong>the children</strong>&nbsp;and&nbsp;<strong>you</strong>
             &nbsp; Collecting these images is illegal.
           </p>
           <p>
-            Collecting can also become a problem when it starts to negatively
-            impact on the other things in your life, such as:
+            Collecting  legal content, such as adult pornography, can also 
+            become a problem when it starts to negatively impact on the 
+            other things in your life, such as:
           </p>
           <ul className="content-list">
             <li>
