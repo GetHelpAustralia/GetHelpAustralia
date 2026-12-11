@@ -117,7 +117,7 @@ const RecognisingAndDealingWithFeelingsModuleData = [
             situations as a form of self-soothing, escapism and stress relief.
           </p>
           <p>
-            They may be aware that these are not coping strategies but for a
+            They may be aware that these are not healthy coping strategies but for a
             variety of reasons struggle to identify other healthier ways of
             dealing with these feelings. Improving your ability to regulate and
             manage your emotions and deal with your problems in a healthier way
@@ -259,7 +259,7 @@ const RecognisingAndDealingWithFeelingsModuleData = [
           </ul>
           <br />
           <p>
-            Spend some time reflecting on your thinking errors.
+            Spend some time reflecting on your thinking errors and how these may contribute to problematic or illegal behaviours. 
           </p>
           <br />
         </>
