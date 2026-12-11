@@ -272,7 +272,7 @@ const FantasyModuleData = [
           <h4 className="secondary-color">Problematic fantasies</h4>
           <p>
             So, imagine you are a 48 year old man and you are having a sexual
-            fantasy about a 17 year old. Is this illegal? No. But is this
+            fantasy about a 18 year old. Is this illegal? No. But is this
             appropriate? We think not, because there is likely to be a
             difference in power, whether that be related to age, money, or life
             experience. When there is power imbalance between individuals, it
