@@ -421,12 +421,8 @@ const FantasyModuleData = [
               <div>
                 <h4 className="secondary-color">Answer:</h4>
                 <p>
-                  This is an inappropriate fantasy. A child needs to be 16 or 17
-                  years old (depending on your state/territory in Australia) to
-                  consent to sexual activity and any sexualised content
-                  featuring someone who is under 18 years old is illegal.
-                  Regardless of how old you are, sexual activity with a child is
-                  illegal.
+                  This is an inappropriate fantasy and regardless of how old you are,
+                  sexual activity with a child under the age of consent is illegal.
                 </p>
               </div>
             </AccordionDetails>
