@@ -671,12 +671,12 @@ const FantasyModuleData = [
           </p>
           <p>
             <h5 className="secondary-color">6. Urge surfing</h5>
-            Imagine your fantasy as being like a giant wave. It will build and
-            build to a peak and then suddenly go the other way and decline in
-            intensity. If you do not masturbate, eventually the urge to do so
-            will go away. This happens with all urges, not just sexual urges;
-            for example if you are craving chocolate, eventually this craving
-            will go away. Urges never stay.
+            Imagine your urge  as being like a giant wave. It will build and build 
+            to a peak and then suddenly go the other way and decline in intensity. 
+            If you do not masturbate, eventually the urge to do so will go away. 
+            This happens with all urges, not just sexual urges; for example if you 
+            are craving chocolate, eventually this craving will go away. Urges 
+            never stay.
           </p>
           <p>
             <h5 className="secondary-color">7. Sensory Blocker</h5>
