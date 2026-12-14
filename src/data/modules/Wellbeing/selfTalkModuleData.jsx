@@ -28,7 +28,7 @@ const selfTalkModuleData = [
             <li>your behaviour</li>
             <li>your view of the world</li>
           </ul>
-          <p>We can talk to ourselves in critical and complementary ways.</p>
+          <p>We can talk to ourselves in critical and Positive ways.</p>
           <hr />
           <h5 className="secondary-color">Starting Point</h5>
           <p>
@@ -64,9 +64,8 @@ const selfTalkModuleData = [
           <p>
             Focusing on unhelpful thoughts may lead to decreased motivation as
             well as greater feelings of helplessness and sometimes depression.
-            For some people it also contributes to their sexual offending as
-            they use it to justify harmful behaviours, so it’s definitely
-            something to fix.
+            For some people it also contributes to their sexual offending as 
+            they use it to justify harmful behaviours, so it's definitely important to address.
           </p>
           <br />
           <img
@@ -77,9 +76,9 @@ const selfTalkModuleData = [
           <br />
           <br></br>
           <hr />
-          <h5 className="secondary-color">Complementary self-talk</h5>
+          <h5 className="secondary-color">Positive self-talk</h5>
           <p>
-            There are two kinds of complementary self-talk- the kind that
+            There are two kinds of Positive self-talk- the kind that
             encourages healthy behaviour and the kind that enhances your
             self-esteem.
           </p>
@@ -177,7 +176,7 @@ const selfTalkModuleData = [
             <span className="secondary-color">4. </span>
             <b>Use pleasant language.</b> If you constantly say “I can’t” you
             will convince yourself that it’s true. Replace critical words with
-            complementary ones.
+            Positive ones.
           </p>
           <p>
             <span className="secondary-color">5. </span>
@@ -192,7 +191,7 @@ const selfTalkModuleData = [
           </p>
           <p>
             <span className="secondary-color">6. </span>
-            <b>Don’t be too hard on yourself.</b> It takes time, practice and
+            <b>Give it time.</b> It takes time, practice and
             determination to change negative thinking and adopt a more
             optimistic approach.
           </p>
@@ -302,7 +301,7 @@ const selfTalkModuleData = [
             value={responses.understanding_self_talk}
             onChange={onQuestionChange}
           >
-            I now have a better understanding of complementary and critical
+            I now have a better understanding of Positive and critical
             self-talk.
           </ReflectionQuestion>
           <ReflectionQuestion
