@@ -195,12 +195,6 @@ const DisclosureModuleData = [
               the media.
             </li>
             <li>
-              - For people under investigation and their families, we recommend
-              temporarily deactivating social media accounts or adjusting
-              privacy settings during sentencing hearings to minimise exposure
-              to media coverage.
-            </li>
-            <li>
               - If you are worried about potential targeting by people in the
               community, it’s advisable to get in touch with the police, who can
               assess the possibility of implementing added security measures.
