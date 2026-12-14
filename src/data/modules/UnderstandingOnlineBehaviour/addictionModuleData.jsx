@@ -177,7 +177,7 @@ const AddictionModuleData = [
              It is quite common that people replace one addiction with another. 
             Be aware of this, and if you have had other addictions in the 
             past or currently, you may need specific support to address these. 
-            Organisations that may help include&nbsp;
+            Organisations that may help include {" "}
             <a
               href="https://www.saa-australia.org/"
               target="_blank"
