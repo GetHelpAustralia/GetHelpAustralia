@@ -38,8 +38,7 @@ const MotivationForChangeModuleData = [
               through it will increase your understanding and awareness. Take
               one step at a time and don’t rush through the guide. You need to
               engage in the work and reflect on your life. It has taken a long
-              time to get where you are and change can take time too. Don’t be
-              hard on yourself if it doesn’t happen overnight. People who
+              time to get where you are and change can take time too. Recognise that change doesn't happen overnight. People who
               struggle with sexual thoughts or behaviour towards children often
               have feelings of fear, guilt, and shame. This can reduce their
               self-esteem and hopes for the future. You can find more about{" "}
@@ -302,12 +301,11 @@ const MotivationForChangeModuleData = [
               motivated, so don’t hesitate to ask them how you’re doing.
             </p>
             <p>
-              It’s also important to notice your own progress and give yourself
-              a pat on the back. We suggest taking a moment every day or every
+              It’s also important to notice your own progress. We suggest taking a moment every day or every
               few days to look at your goals. If you haven’t reached them, think
               about what made it tough and how you can overcome those
-              challenges. And if you have succeeded, don’t forget to praise
-              yourself and acknowledge your progress. You can keep adding new
+              challenges. And if you have succeeded, don't forget to acknowledge this positive progress. 
+              You can keep adding new
               goals as you achieve your current ones.
             </p>
             <p>
