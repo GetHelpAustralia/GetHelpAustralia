@@ -305,35 +305,19 @@ const DisclosureModuleData = [
           </ul>
           <h4 className="secondary-color">Talking to employers</h4>
           <p>
-            When disclosing convictions to employers, these suggestions might
-            help.
+            It can be very difficult to talk about concerning or illegal sexual thoughts or behaviours.
           </p>
           <ul className="content-list">
             <li>
-              Be prepared: have a script ready for explaining past offences.
+              Honesty in interviews: you don't always need to disclose details 
+              on application forms. Instead, confirm you have a conviction 
+              and are happy to discuss at interview, where you can explain in more detail.
             </li>
             <li>
-              Know your record: understand your criminal record’s content and
-              how it impacts job applications.
+              Present progress: explain the offence simply, discuss positive changes made since then, and express your commitment to not re-offend.
             </li>
             <li>
-              Check employer policies: understand your potential employer’s
-              policy on hiring individuals with convictions.
-            </li>
-            <li>
-              Honesty in interviews: you don’t always need to disclose details
-              on application forms. Instead, confirm you have a conviction and
-              are happy to discuss at interview where you can explain in more
-              detail and the changes you have made in your life.
-            </li>
-            <li>
-              Present progress: explain the offence simply, discuss positive
-              changes made since then, and express your commitment to not
-              re-offend.
-            </li>
-            <li>
-              Positivity and honesty: stay confident, honest, and true to
-              yourself while discussing the situation.
+              Positivity and honesty: stay honest while discussing the situation.
             </li>
           </ul>
           <h4 className="secondary-color">Talking to friends</h4>
