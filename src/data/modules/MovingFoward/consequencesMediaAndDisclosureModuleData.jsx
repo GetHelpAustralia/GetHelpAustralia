@@ -276,9 +276,7 @@ const DisclosureModuleData = [
               individuals if they wish to talk more.
             </li>
             <li>
-              Help them understand sexual offending: help your partner
-              understand the complexity of the situation by offering information
-              about sexual offending. Refer them to reliable resources or
+              Help them understand what has happened, and answer their questions honestly. Refer them to reliable resources or
               helplines.
             </li>
           </ul>
