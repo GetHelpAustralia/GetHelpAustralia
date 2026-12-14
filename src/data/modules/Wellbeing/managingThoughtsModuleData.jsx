@@ -23,7 +23,8 @@ const ManagingThoughtsModuleData = [
               these thoughts, fantasies and behaviours but{" "}
               <strong>YOU ARE IN CONTROL</strong>
               &nbsp;and&nbsp;<strong>you can make a choice</strong>&nbsp;as to
-              how much attention you choose to give to them.
+              how much attention you choose to give to them. If you are finding it 
+              difficult to manage these thoughts contact our anonymous helpline on <strong>1800 01 1800.</strong>
             </p>
             <p>
               Next time you have an unhealthy thought, urge, or behaviour, you
@@ -37,7 +38,7 @@ const ManagingThoughtsModuleData = [
               Sometimes we need to remove ourselves from the situation in which
               we are fantasising. Get up, get out of that room, leave the house
               if you have to. Go anywhere that stops you from having that sexual
-              fantasy. Put yourself around people so that you can’t masturbate.
+              fantasy. Put yourself around other adults to help disrupt the fantasy.
             </p>
             <h5 className="secondary-color">Active distraction</h5>
 
@@ -72,9 +73,8 @@ const ManagingThoughtsModuleData = [
               urge; what are the negative outcomes of engaging in this?'
             </p>
             <p>
-              ‘I know if I keep having this thought, I am more likely to act on
-              this fantasy; what are the consequences if I was caught?’. Remind
-              yourself of why you are motivated to manage these thoughts, urges,
+              'I know if I keep having this thought, I am more likely to act on this fantasy; what are the consequences for others and myself?' 
+              Remind yourself of why you are motivated to manage these thoughts, urges,
               and/or behaviours. It may be helpful to have some challenges
               written down somewhere to remind you of them.
             </p>
@@ -92,10 +92,10 @@ const ManagingThoughtsModuleData = [
             </p>
             <h5 className="secondary-color">Urge surfing</h5>
             <p>
-              Imagine your fantasy as being like a giant wave. It will build and
-              build to a peak and then suddenly go the other way and decline in
-              intensity. If you do not masturbate, eventually the urge to do so
-              will go away. This happens with all urges, not just sexual urges;
+              Imagine your urge as being like a giant wave. It will build and build 
+              to a peak and then suddenly go the other way and decline in intensity. 
+              If you do not masturbate, eventually the urge to do so will go away. 
+              This happens with all urges, not just sexual urges;
               for example if you are craving chocolate, eventually this craving
               will go away. Urges never stay, they usually are at their worst
               for 20 minutes. Reminding yourself that it will pass can be a
@@ -117,12 +117,10 @@ const ManagingThoughtsModuleData = [
             </p>
             <h5 className="secondary-color">Praise your success</h5>
             <p>
-              The most important thing is to praise yourself for your success.
-              If you are able to stop a particular fantasy, congratulate
-              yourself. Treat yourself to something nice to eat or do something
-              you enjoy. Stopping fantasies can be difficult, especially if you
-              are used to having them, so you need to give yourself credit for
-              that.
+             It is important to acknowledge your positive progress. 
+              If you are able to stop a particular fantasy, congratulate yourself. 
+              Managing fantasies can be difficult, especially if you are used 
+              to having them, so you need to acknowledge your positive progress.
             </p>
             <br></br>
           </div>
@@ -147,9 +145,9 @@ const ManagingThoughtsModuleData = [
             </p>
             <ul className="content-list">
               <li>
-                ‘All or nothing’ thinking – For example I will never masturbate
-                again to stop my attraction to children without thinking of how
-                to manage sexual needs.
+                ‘All or nothing’ thinking – e.g. “I will never masturbate again.” 
+                It may be more helpful to think about healthy and legal ways to 
+                respond to sexual desires when they arise.
               </li>
               <li>
                 Over-generalising – over generalising from one specific
