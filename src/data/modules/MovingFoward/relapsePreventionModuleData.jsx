@@ -159,10 +159,10 @@ const RelapsePreventionModuleData = [
             as ever, and you still have the same feelings.
           </p>
           <p>
-            When you feel that way, it’s really easy to think ‘I might as well
-            just do it’.&nbsp; Remember though, you still have a choice and you
-            can still choose to do the right thing – right for you and right for
-            others.
+           When you feel that way, it's really easy to think 'I might as well just do it'. 
+            Remember though, you still have a choice and you can still choose to do the 
+            right thing — right for you and right for others. If you are worried about your 
+            behaviour, call the Stop It Now! Helpline on 1800 01 1800. 
           </p>
           <p>
             <h5 className="secondary-color">Lapse</h5>
