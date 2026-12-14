@@ -273,9 +273,8 @@ const DisclosureModuleData = [
               individuals if they wish to talk more.
             </li>
             <li>
-              Help them understand sexual offending: help your partner
-              understand the complexity of the situation by offering information
-              about sexual offending. Refer them to reliable resources or
+              Help them understand what has happened, and answer their 
+              questions honestly. Refer them to reliable resources or
               helplines.
             </li>
           </ul>
@@ -304,7 +303,8 @@ const DisclosureModuleData = [
           </ul>
           <h4 className="secondary-color">Talking to employers</h4>
           <p>
-            When disclosing convictions to employers, these suggestions might
+           It can be very difficult to talk about
+            concerning or illegal sexual thoughts or behaviour. When disclosing convictions to employers, these suggestions might
             help.
           </p>
           <ul className="content-list">
@@ -320,15 +320,15 @@ const DisclosureModuleData = [
               policy on hiring individuals with convictions.
             </li>
             <li>
-              Honesty in interviews: you don’t always need to disclose details
-              on application forms. Instead, confirm you have a conviction and
-              are happy to discuss at interview where you can explain in more
-              detail and the changes you have made in your life.
+              Honesty in interviews: you don’t always need to disclose details 
+              on application forms. Instead, confirm you have a conviction 
+              and are happy to discuss at interview where you can explain in 
+              more detail. 
             </li>
             <li>
-              Present progress: explain the offence simply, discuss positive
-              changes made since then, and express your commitment to not
-              re-offend.
+              Present progress: explain the offence simply, 
+              discuss positive changes made since then, and 
+              express your commitment to not re-offend.
             </li>
             <li>
               Positivity and honesty: stay confident, honest, and true to
