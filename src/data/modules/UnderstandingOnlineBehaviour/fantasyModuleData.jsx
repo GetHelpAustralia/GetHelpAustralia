@@ -490,19 +490,13 @@ const FantasyModuleData = [
             fantasies.
           </p>
           <p>
-            If you masturbate to these fantasies, especially to the point of
-            ejaculation, this positively reinforces the sexual attraction.
+            Pairing sexual pleasure (including through masturbation) with thoughts, 
+            images or sexual communication involving children can reinforce these 
+            problematic sexual associations.
           </p>
           <p>
-            Masturbation to the point of ejaculation is extremely pleasurable,
-            so over time, the things that we think about during masturbation are
-            likely to be associated with feelings of arousal and sexual
-            gratification.
-          </p>
-          <p>
-            This means that masturbating to pictures of children or whilst
-            engaged in sexual communication with or about a child increases the
-            possibility of becoming aroused at the sight or thought of a child.
+            Recognising and interrupting this pattern can help you manage your sexual 
+            thoughts and behaviours safely and reduce the risk of harm to children.
           </p>
           <br></br>
           <h4 className="secondary-color">
