@@ -119,12 +119,11 @@ const ManagingThoughtsModuleData = [
             </p>
             <h5 className="secondary-color">Praise your success</h5>
             <p>
-              The most important thing is to praise yourself for your success.
-              If you are able to stop a particular fantasy, congratulate
-              yourself. Treat yourself to something nice to eat or do something
-              you enjoy. Stopping fantasies can be difficult, especially if you
-              are used to having them, so you need to give yourself credit for
-              that.
+              It is important to acknowledge your positive progress. 
+              If you are able to stop a particular fantasy, congratulate 
+              yourself. Managing fantasies can be difficult, especially 
+              if you are used to having them, so you need to acknowledge 
+              your positive progress.
             </p>
             <br></br>
           </div>
