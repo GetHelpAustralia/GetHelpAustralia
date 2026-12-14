@@ -39,7 +39,7 @@ const MotivationForChangeModuleData = [
               one step at a time and don’t rush through the guide. You need to
               engage in the work and reflect on your life. It has taken a long
               time to get where you are and change can take time too. Recognise 
-              that change doesn't happen overnigh. People who
+              that change doesn't happen overnight. People who
               struggle with sexual thoughts or behaviour towards children often
               have feelings of fear, guilt, and shame. This can reduce their
               self-esteem and hopes for the future. You can find more about{" "}
