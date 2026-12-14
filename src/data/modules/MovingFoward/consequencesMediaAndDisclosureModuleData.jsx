@@ -163,69 +163,6 @@ const DisclosureModuleData = [
     },
   },
   {
-    id: 3,
-    title: "Dealing with media",
-    description: {
-      type: "content",
-      content: (
-        <div className="tab-main-content">
-          <br></br>
-          <h4 className="secondary-color">Dealing with the media</h4>
-          <p>
-            The media don’t publish information about every online child sexual
-            abuse offence but people often worry about this being a possiblity.
-          </p>
-          <p>
-            Court reporters attend criminal courts and may choose to cover any
-            case. These reporters are overseen by the Australian Institute of
-            Judicial Administration (AIJA), adhering to clear reporting
-            guidelines. They are permitted to report information presented in
-            court about the criminal case, as long as the details are publicly
-            available.
-          </p>
-          <p>
-            There are steps you can take to mitigate the impact of media
-            coverage.
-          </p>
-          <h5 className="secondary-color">What to do</h5>
-          <ul>
-            <li>
-              - You might want to think about whether to tell close family or
-              friends if you’re worried they'll discover the situation through
-              the media.
-            </li>
-            <li>
-              - If you are worried about potential targeting by people in the
-              community, it’s advisable to get in touch with the police, who can
-              assess the possibility of implementing added security measures.
-            </li>
-          </ul>
-          <h5 className="secondary-color">What not to do</h5>
-          <ul>
-            <li>
-              - Don’t look for similar cases covered by the media. It can be
-              distressing and sentencing outcomes vary from case to case.
-            </li>
-          </ul>
-          <p>
-            <a
-              className="secondary-color"
-              href="https://www.stopitnow.org.uk/wp-content/uploads/2023/11/Media-case-study.m4a"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <u>Find a story here</u>
-            </a>{" "}
-            explaining the experience of someone in the U.K that Stop It Now!
-            supported who faced media coverage and how they managed the
-            situation and how they coped.
-          </p>
-          <br></br>
-        </div>
-      ),
-    },
-  },
-  {
     id: 4,
     title: "How to tell people about your sexual offences",
     description: {
