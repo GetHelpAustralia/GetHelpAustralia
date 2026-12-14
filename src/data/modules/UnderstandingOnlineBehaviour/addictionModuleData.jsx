@@ -174,12 +174,10 @@ const AddictionModuleData = [
           <br></br>
           <h4 className="secondary-color">HEALTH&nbsp;WARNING:</h4>
           <p>
-            It is quite common that people replace one addiction with another.
-            Be aware of this and if you have found that you have had other
-            addictions in the past or other current addictions you may need to
-            get specific support to address these. There are a number of
-            organisations that may be helpful for specific addictions, such
-            as&nbsp;
+           It is quite common that people replace one addiction with another. 
+            Be aware of this, and if you have had other addictions in the 
+            past or currently, you may need specific support to address these. 
+            Organisations that may help include
             <a
               href="https://www.saa-australia.org/"
               target="_blank"
