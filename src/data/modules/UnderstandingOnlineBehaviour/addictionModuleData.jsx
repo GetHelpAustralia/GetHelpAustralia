@@ -127,13 +127,13 @@ const AddictionModuleData = [
           </h4>
           <br></br>
           <p>
-            Wrong – it is important to remember that addiction is not an excuse
-            for harmful behaviours. Illegal online sexual behaviour is harmful,
-            and the first time you engaged in this behaviour you made a decision
-            to do so. It may have felt like it was harder to stop over time but
-            each time you engaged in the behaviour you still had a choice.
-            What's important is that you now see this and are doing something
-            about it.
+              Wrong – it is important to remember that addiction is not an excuse for 
+            harmful behaviours. If you have accessed sexual images of children 
+            or spoken to children online this is illegal and harmful, and when 
+            you engaged in this behaviour you made a decision to do so. 
+            It may have felt like it was harder to stop over time but each time 
+            you engaged in the behaviour you still had a choice. What's important 
+            is that you now see this and are doing something about it.
           </p>{" "}
           <p>
             Addiction may be an element that helps you understand your pathway
