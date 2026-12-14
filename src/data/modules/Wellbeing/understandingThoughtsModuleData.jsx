@@ -62,9 +62,9 @@ const UnderstandingThoughtsModuleData = [
               behaviour are connected, and interact and influence one another.
               Sometimes people are able to take responsibility for their
               behaviour but struggle to understand the thoughts and feelings
-              that were driving the behaviour. If you have engaged in
-              problematic behaviour, these modules can help you to explore the
-              thoughts and feelings underpinning that behaviour.
+              that were driving the behaviour. If you have engaged in 
+              problematic or illegal behaviour, these modules can help you 
+              to explore the thoughts and feelings underpinning that behaviour.
             </p>
             <p>
               If you are worried about your sexual thoughts, but have not acted
@@ -169,14 +169,11 @@ const UnderstandingThoughtsModuleData = [
                 children?
               </li>
               <li>
-                What do you feel like doing when you have the urge to view
-                sexual images involving children, or havesexual thoughts about
-                children?
+                Do you engage with the thoughts or urges you are experiencing?
               </li>
               <li>
-                How often do you masturbate to sexual fantasies about children?
+                Do you have any other sexual thoughts that concern you?
               </li>
-              <li>Do you have any other sexual thoughts that concern you?</li>
             </ol>
             <p>
               From the answers to these questions you will have started to
@@ -288,13 +285,6 @@ const UnderstandingThoughtsModuleData = [
               your mind, like a spontaneous memory. Arousal increases if you act
               on it.
             </p>
-            <p>
-              For example, if you engage in a sexual fantasy, masturbate or look
-              at sexual images, the arousal will continue to increase until it
-              plateaus for a while. Continuing to engage with the fantasy or
-              sexual behaviour can lead to orgasm, followed by a decrease in
-              arousal.
-            </p>
             <p className="text-center">
               <img
                 src={pictureTwo}
@@ -303,12 +293,13 @@ const UnderstandingThoughtsModuleData = [
               />
             </p>
             <p>
-              Although the initial sexual arousal may not be a reaction you can
-              control, all along the continuum, the arousal can be controlled
-              and interrupted – if you wish to do so – right up until the point
-              of orgasm has begun. However, the desire and motivation to stop
-              the process typically reduces the further along the continuum you
-              allow yourself to progress.
+              Although the external stimulus may not be something you can control, 
+              all along the continuum, the arousal can be controlled and interrupted — 
+              if you wish to do so — right up until the point orgasm has begun. 
+              However, the desire and motivation to stop the process typically 
+              reduces the further along the continuum you allow yourself to progress. 
+              This is why it is important to implement interruptions or control as 
+              early as possible.
             </p>
             <br></br>
             <h4 className="secondary-color">
