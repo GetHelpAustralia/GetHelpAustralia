@@ -54,7 +54,7 @@ const SelfEsteemAndAssertivenessModuleData = [
           <p>
             <strong>2. Build pleasant relationships</strong>
             <br />
-            Try to associate with people who will not put you down and whom you
+            Try to associate with adults who will not put you down and whom you
             feel able to talk to about your feelings. If you spend time around
             positive and supportive people, you are more likely to have a better
             self-image and feel more confident.
@@ -235,11 +235,12 @@ const SelfEsteemAndAssertivenessModuleData = [
           <br></br>
           <h4 className="secondary-color">Self Esteem and Assertiveness</h4>
           <p>
-            People with low self-esteem often struggle to be assertive; this can
-            be because they don’t feel they deserve to be listened to. However,
-            learning to be assertive and being able to share your views with
-            others in a healthy way can help improve your self-esteem. Once you
-            can see other people value your views then you can see it yourself.
+            People with low self-esteem often struggle to be assertive in their 
+            adult relationships; this can be because they don’t feel they deserve 
+            to be listened to. However, learning to be assertive in your adult 
+            relationships and being able to share your views with others in a 
+            healthy way can help improve your self-esteem. Once you can see other 
+            people value your views then you can see it yourself.
           </p>
           <br></br>
           <h4 className="secondary-color">Learn to be assertive</h4>
@@ -250,7 +251,7 @@ const SelfEsteemAndAssertivenessModuleData = [
           </p>
           <p>
             Assertive individuals are able to get their point of view across in
-            a calm and positive way, without being either aggressive or passive.
+            a calm and positive way within their adult relationships, without being either aggressive or passive.
             Someone who is assertive states their needs and opinions clearly, so
             that people take notice. Being assertive is a skill which can be
             developed. It requires patience and practice and can result in
@@ -259,7 +260,7 @@ const SelfEsteemAndAssertivenessModuleData = [
             anxiety.
           </p>
           <p>
-            To be assertive you need to speak up for yourself in a way that does
+            To be assertive you need to speak up for yourself within your adult relationships in a way that does
             not upset the other person. It can involve saying no, which can be
             difficult, especially if it is a family member or friend who is
             asking us to do something.
@@ -267,7 +268,7 @@ const SelfEsteemAndAssertivenessModuleData = [
           <p>Here is a list of things that might help:</p>
           <ul className="content-list">
             <li>
-              Use the skill of self-talk to help you with being assertive, i.e.,
+              Use the skill of self-talk to help you with being assertive within your adult relationships, i.e.,
               identify your thoughts that are stopping you from speaking up for
               yourself and challenge them with more assertive thoughts (you can
               practice this skill more in our{" "}
@@ -295,7 +296,7 @@ const SelfEsteemAndAssertivenessModuleData = [
               more personal space, it’s helpful not to include other people.
             </li>
             <li>
-              Remember that you want to maintain the relationship and that most
+              Remember that you want to maintain the adult relationship and that most
               people do not intend to deliberately hurt your feelings.
             </li>
             <li>
