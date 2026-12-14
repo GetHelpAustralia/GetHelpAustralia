@@ -28,10 +28,9 @@ const DisclosureModuleData = [
           </p>
           <h5 className="secondary-color">Charged</h5>
           <p>
-            In cases where you are charged with offences, a court date will be
-            assigned for your appearance. This initial hearing typically takes
-            place in a Magistrates Court, but depending on the nature of the
-            offences, your case might be transferred to a District Court.
+            This initial hearing typically takes place in a Magistrates Court, 
+            but depending on the nature of the offences, your case might be 
+            transferred to a District or County Court. 
           </p>
           <p>
             During the court appearance, you will have the opportunity to enter
@@ -193,12 +192,6 @@ const DisclosureModuleData = [
               - You might want to think about whether to tell close family or
               friends if you’re worried they'll discover the situation through
               the media.
-            </li>
-            <li>
-              - For people under investigation and their families, we recommend
-              temporarily deactivating social media accounts or adjusting
-              privacy settings during sentencing hearings to minimise exposure
-              to media coverage.
             </li>
             <li>
               - If you are worried about potential targeting by people in the
