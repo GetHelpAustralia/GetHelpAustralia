@@ -183,12 +183,13 @@ const DisclosureModuleData = [
           <h4 className="secondary-color">Understanding reactions</h4>
           <p>
             Understanding how other people might feel can help you anticipate
-            how they might react. Sexual thoughts or behaviours involving
-            children are unexpected and naturally raise numerous questions. For
-            instance, your partner might wonder about your motivations, the
-            consequences for you, how it impacts them, the well-being of any
-            children you have, and the implications for the future. Think about
-            your own emotions of fear and distress. Other people are likely to
+            how they might react. Disclosures related to sexual thoughts or 
+            behaviour towards children can cause strong reactions, concerns 
+            and questions. For instance, your partner might wonder about 
+            your motivations, harm caused to children, the consequences 
+            for you and your family, how it impacts them, the well-being 
+            of any children you have, and the implications for the future. 
+            Think about your own emotions of fear and distress. Other people are likely to
             share these emotions and will also be shocked by finding out about
             your behaviour through you or the police.
           </p>
