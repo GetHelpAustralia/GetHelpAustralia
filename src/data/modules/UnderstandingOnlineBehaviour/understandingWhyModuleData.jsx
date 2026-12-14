@@ -196,7 +196,7 @@ const understandingWhyModuleData = [
             following table in as much detail as possible.
           </p>
           <p>
-            You can use the ‘feelings word bank’ below if needed. Remeber to
+            You can use the ‘feelings word bank’ below if needed. Remember to
             think about the pathway to any inappropriate and/or illegal
             behaviour you have engaged in.
           </p>
