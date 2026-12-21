@@ -45,9 +45,6 @@ const GuiltAndShameModuleData = [
               alt="Shame Spiral"
             />
           </div>
-          <p className="text-center">
-            <i>Adapted from Self Love and Rainbows</i>
-          </p>
           <br />
           <p>
             This module aims to help you recognise if you're feeling shame and
