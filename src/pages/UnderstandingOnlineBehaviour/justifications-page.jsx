@@ -95,8 +95,9 @@ const JustificationsModule = ({ showMenu }) => {
         <h4 className="secondary-color">Objectives</h4>
         <p>This module will help you explore and understand:</p>
         <ul className="content-list">
-          <li>your current sexual and non-sexual fantasies</li>
-          <li>the link between your fantasies and your online behaviour</li>
+          <li>what justifications are and how they influence your thoughts and behaviours</li>
+          <li>how to recognise justifications you may use to excuse or minimise harmful behaviours</li>
+          <li>how to challenge these justifications using more helpful thinking to support positive behaviour change</li>
         </ul>
         <Module
           modules={processedModules}
